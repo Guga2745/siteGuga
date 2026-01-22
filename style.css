@@ -1,0 +1,138 @@
+#img1{
+    height: 38px;
+    width: 38px;
+    
+}
+
+#div1{
+    display: flex;
+
+}
+#img2{
+    height: 380px;
+    width: 380px;
+    margin-top: 120px;
+    margin-left: 30px;
+    border-radius: 30%;
+    box-shadow: 0px 0px 80px rgba(255, 208, 0, 0.596);
+    
+}
+
+body{
+    background-image: url("pexels-pixabay-73873.jpg");
+    background-position: center;
+   
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 16px;
+    align-items: center;
+    background-color:white;
+    border-radius: 0px;
+    margin-top: 0px;
+
+}
+
+#h21{
+    color: #430200;
+    margin-right: 800px ;
+
+}
+
+li{
+   color: black;
+    display: inline-block;
+    padding: 8px 0px;
+    font-size: 20px;
+    text-decoration: none;
+
+    
+}
+
+a{
+    color: black;
+    display: inline-block;
+    padding: 8px 8px;
+    font-size: 17px;
+    text-decoration: none;
+    
+}
+
+#li1{
+    background-color: #e01e00b0;
+    border-radius:50px;
+    padding: 6px 13px;
+    display: inline-block;
+    cursor: pointer ;
+    
+}
+#li1:hover{
+    font-weight: bold;
+    transition: 0.3s;
+    background-color: #e00d09ad ;
+    font-weight: bold;
+    
+}
+
+#a1{
+    color: #430200 
+}
+
+#firsttext{
+    color: rgba(255, 255, 255, 0.685);
+    font-size: 45px;
+    /* margin-right: 400px; */
+    display: flex;
+    margin-left: 80px;
+    width: 700px;
+    margin-top: 120px;
+    font-weight: bold;
+}
+
+#segundo{
+    color: rgba(255, 187, 0, 0.856);
+    font-size: 55px;
+    margin-top: 24px;
+    margin-left: 80px;
+    width: 700px;
+    font-weight: bold;
+}
+
+#terceiro{
+    color: rgba(255, 255, 255, 0.685);
+    margin-top: 70px;
+    font-size: 25px;
+    width: 450px;
+    margin-left: 80px;
+    
+
+}
+
+#botao1{
+    color:rgba(255, 255, 255, 0.685); ;
+    background-color: rgba(0, 0, 0, 0.479);
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 13px;
+    margin-left: 80px;
+
+}
+
+#botao1:hover{
+    background-color: rgba(0, 0, 0, 0.959);
+    transform: scale(1.05);
+    transition: ease-in-out 0.3s;
+
+}
